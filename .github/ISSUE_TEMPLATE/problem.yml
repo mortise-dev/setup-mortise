@@ -1,0 +1,43 @@
+name: A problem
+description: The action fails, installs the wrong thing, or does not match what the README says.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste tokens, secrets or source code that you want to keep private.
+  - type: input
+    id: action-version
+    attributes:
+      label: Action version
+      description: The ref after `uses:`, such as `mortise-dev/setup-mortise@v1`.
+      placeholder: "v1"
+    validations:
+      required: true
+  - type: input
+    id: runner
+    attributes:
+      label: Runner
+      description: The `runs-on` value, or the operating system of a self-hosted runner.
+      placeholder: "ubuntu-latest"
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: The step in the workflow
+      description: The `uses:` step with its inputs.
+      render: yaml
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The steps, and what you saw. Paste the lines of the log that show the failure.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
