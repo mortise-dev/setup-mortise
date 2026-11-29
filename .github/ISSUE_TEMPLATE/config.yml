@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/mortise-dev/setup-mortise/security/advisories/new
+    about: Report a vulnerability in private. Do not open a public issue for it.
+  - name: A problem in Mortise itself
+    url: https://github.com/mortise-dev/mortise/issues/new/choose
+    about: The action installs Mortise. A problem with what mortise finds or prints belongs to the Mortise repository.
